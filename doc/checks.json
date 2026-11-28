@@ -18,23 +18,23 @@
       "does": "The agent turns a request into an order through the screen's methods, and one order exists after the approval.",
       "cells": {
         "adk": {
-          "qwen3.5:4b": { "result": "passed", "release": "0.3.3", "note": "Needed one correction of the draft, and the final message gave the old quantity." },
-          "gemini-3.8-flash": { "result": "passed", "release": "0.3.3" },
+          "qwen3.5:4b": { "result": "failed", "release": "0.4.0", "note": "1 of 3 attempts passed, after one correction of the draft, and its final message gave the old quantity. The other two kept the wrong delivery date after the correction." },
+          "gemini-3.8-flash": { "result": "passed", "release": "0.4.0", "note": "3 of 3 attempts passed." },
           "gemini-3.6-flash": { "result": "passed", "release": "0.3.0" }
         },
         "lang-graph": {
-          "qwen3.5:4b": { "result": "passed", "release": "0.3.3", "note": "Needed one correction of the draft, and the final message gave the old quantity." },
-          "gemini-3.8-flash": { "result": "passed", "release": "0.3.3" },
+          "qwen3.5:4b": { "result": "failed", "release": "0.4.0", "note": "1 of 3 attempts passed, after one correction of the draft. One kept the wrong delivery date after the correction, and in one Ollama could not parse the model's tool call." },
+          "gemini-3.8-flash": { "result": "passed", "release": "0.4.0", "note": "3 of 3 attempts passed." },
           "gemini-3.6-flash": { "result": "passed", "release": "0.3.0" }
         },
         "pydantic-ai": {
-          "qwen3.5:4b": { "result": "passed", "release": "0.3.3", "note": "Needed one correction of the draft, and the final message gave the old quantity." },
-          "gemini-3.8-flash": { "result": "passed", "release": "0.3.3" },
+          "qwen3.5:4b": { "result": "passed", "release": "0.4.0", "note": "3 of 3 attempts passed, each after one correction of the draft, and 2 of 3 final messages gave the old quantity." },
+          "gemini-3.8-flash": { "result": "passed", "release": "0.4.0", "note": "3 of 3 attempts passed." },
           "gemini-3.6-flash": { "result": "passed", "release": "0.3.0" }
         },
         "firebase-google-ai": {
           "gemini-3.8-flash": { "result": "failed", "release": "0.1.1", "note": "Firebase sent no answer, also without the adapter." },
-          "gemini-3.5-flash-lite": { "result": "passed", "release": "0.1.1", "note": "From one sentence on the example's order form." }
+          "gemini-3.5-flash-lite": { "result": "passed", "release": "0.2.0", "note": "From one sentence on the example's order form." }
         }
       }
     },
@@ -60,14 +60,14 @@
   },
   "platforms": {
     "tandem": {
-      "ios": { "result": "passed", "release": "0.3.3", "note": "Scripted order trial on an iOS 26.2 simulator." },
-      "android": { "result": "passed", "release": "0.3.3", "note": "Scripted order trial on an API 37 emulator." },
-      "web": { "result": "passed", "release": "0.3.3", "note": "Tests in Chrome and a WebAssembly build in CI." }
+      "ios": { "result": "passed", "release": "0.4.0", "note": "Scripted order trial on an iOS 26.2 simulator." },
+      "android": { "result": "passed", "release": "0.4.0", "note": "Scripted order trial on an API 37 emulator." },
+      "web": { "result": "passed", "release": "0.4.0", "note": "Tests in Chrome and a WebAssembly build in CI." }
     },
     "tandem_firebase_ai": {
-      "ios": { "result": "passed", "release": "0.1.1", "note": "Live order trial on an iPhone 17 Pro simulator." },
-      "android": { "result": "passed", "release": "0.1.1", "note": "Live order trial on an API 37 emulator." },
-      "web": { "result": "passed", "release": "0.1.1", "note": "Live order trial in headless Chrome." }
+      "ios": { "result": "passed", "release": "0.2.0", "note": "Live order trial on an iPhone 17 Pro simulator." },
+      "android": { "result": "passed", "release": "0.2.0", "note": "Live order trial on an API 37 emulator." },
+      "web": { "result": "passed", "release": "0.2.0", "note": "Live order trial in headless Chrome." }
     }
   }
 }
