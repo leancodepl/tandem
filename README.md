@@ -71,7 +71,7 @@ Here `placeOrder` is listed only while the draft has lines. The agent calls the 
 A coding agent connects through `TandemBridge`, which exists only in a debug build. [An in-app agent](#an-in-app-agent) connects an agent backend or Firebase AI Logic.
 
 > [!NOTE]
-> Tandem is experimental. Its API can change before 1.0.
+> Tandem is 0.x. Its [core API](https://tandem.leancode.co/docs/stability) gets no breaking changes before 1.0. The rest can change in a minor release, with upgrade steps in the CHANGELOG.
 
 ## Quick start
 
