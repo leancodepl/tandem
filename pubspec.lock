@@ -21,10 +21,10 @@ packages:
     dependency: transitive
     description:
       name: advanced_forms
-      sha256: "4b77e79887b1944352b3dd7d9e0bc7b06a4875218486a9e8ff401f2ffcf7af19"
+      sha256: f9995e77ee8aeac6b1b73c0f59fad935646a25fa4a1e766154a065506e0fcdf1
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.0"
+    version: "0.3.1"
   analysis_server_plugin:
     dependency: transitive
     description:

@@ -10,7 +10,7 @@ environment:
   flutter: ">=3.47.0"
 
 dependencies:
-  advanced_forms: ^0.3.0
+  advanced_forms: ^0.3.1
   flutter:
     sdk: flutter
   flutter_hooks: ^0.21.3
